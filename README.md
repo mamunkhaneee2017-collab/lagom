@@ -33,7 +33,8 @@ lagom-website/
 │   ├── main.js           共通の小さな処理（footer年号、現在地のnav表示）
 │   ├── navigation.js     モバイルメニューの開閉
 │   ├── contact.js        お問い合わせフォームの入力チェックと送信
-│   └── staff-demo.js     職員向けデモ(データ層は Spring Boot REST API に差し替え可能)
+│   ├── staff-demo.js     職員向けデモ(データ層は Spring Boot REST API に差し替え可能)
+│   └── staff-export.js   職員向けデモの記録出力(印刷・Excel・Word・テキスト)
 │
 ├── images/
 │   ├── hero/              トップページ用の写真（未収集・準備中）
