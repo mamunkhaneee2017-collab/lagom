@@ -71,6 +71,7 @@
 
     var data = new FormData(form);
     var body =
+      (data.get('company') ? '貴社名: ' + data.get('company') + '\n' : '') +
       'お名前: ' + data.get('name') + '\n' +
       'フリガナ: ' + (data.get('kana') || '') + '\n' +
       '電話番号: ' + data.get('phone') + '\n' +

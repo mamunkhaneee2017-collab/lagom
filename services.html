@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
 <title>サービス一覧｜株式会社LAGOM</title>
 <meta name="description" content="株式会社LAGOMが提供する訪問看護・訪問介護・居宅介護支援・デイサービス・児童発達支援・コンサル事業をご案内します。">
 <link rel="icon" type="image/svg+xml" href="images/icons/favicon.svg">
@@ -14,9 +15,13 @@
 <link rel="stylesheet" href="css/global.css">
 <link rel="stylesheet" href="css/components.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/staff-demo.css">
+<link rel="stylesheet" href="css/theme.css">
 </head>
-<body class="has-sticky-cta">
+<body class="has-sticky-cta theme">
 <a class="skip-link" href="#main">本文へスキップ</a>
+
+<p class="unofficial"><b>非公式・リニューアル提案</b>　このサイトは制作者による提案用サンプルです。株式会社LAGOMの公式サイトは <a href="https://lagom-kango.com/" target="_blank" rel="noopener">lagom-kango.com</a> です。</p>
 
 <header class="site-header">
   <div class="container header-inner">
@@ -24,27 +29,38 @@
       <span class="brand-logo-chip"><img src="images/icons/Lagom Logo.png" alt="株式会社LAGOM" class="brand-logo"></span>
       <span class="wordmark-caption">株式会社LAGOM</span>
     </a>
-    <nav class="main-nav" aria-label="メインメニュー">
-      <a href="about.html">LAGOMについて</a>
-      <a href="services.html">サービス</a>
-      <a href="facilities.html">施設紹介</a>
-      <a href="consider.html">ご利用を検討の方</a>
-      <a href="recruitment.html">採用情報</a>
+    <a class="header-tel" href="tel:0473697520"><small>お電話でのご相談</small><b>047-369-7520</b></a>
+    <div class="header-actions">
+      <a class="btn btn-staff" href="index.html#staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>職員ログイン</a>
+      <a class="btn header-cta" href="contact.html">お問い合わせ</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-bar">
+    <nav class="main-nav container" aria-label="メインメニュー">
+      <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>ホーム</a>
+      <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-8.8C.8 8.4 2.6 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.4 0 5.2 3.4 3.5 7.2C19 16.6 12 21 12 21z"/></svg>LAGOMについて</a>
+      <a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg>サービス</a>
+      <a href="facilities.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>施設紹介</a>
+      <a href="consider.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7"/><path d="M12 17v.01"/></svg>ご利用を検討の方</a>
+      <a href="recruitment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>採用情報</a>
+      <a href="news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8"/></svg>お知らせ</a>
+      <a href="access.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
     </nav>
-    <a class="btn btn-outline header-cta" href="contact.html">お問い合わせ</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
-      <span></span><span></span><span></span>
-    </button>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="モバイルメニュー">
-    <a href="about.html">LAGOMについて</a>
-    <a href="services.html">サービス</a>
-    <a href="facilities.html">施設紹介</a>
-    <a href="consider.html">ご利用を検討の方</a>
-    <a href="recruitment.html">採用情報</a>
-    <a href="news.html">お知らせ</a>
-    <a href="access.html">アクセス</a>
-    <a href="contact.html">お問い合わせ</a>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>ホーム</a>
+    <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-8.8C.8 8.4 2.6 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.4 0 5.2 3.4 3.5 7.2C19 16.6 12 21 12 21z"/></svg>LAGOMについて</a>
+    <a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg>サービス</a>
+    <a href="facilities.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>施設紹介</a>
+    <a href="consider.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7"/><path d="M12 17v.01"/></svg>ご利用を検討の方</a>
+    <a href="recruitment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>採用情報</a>
+    <a href="news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8"/></svg>お知らせ</a>
+    <a href="access.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
+    <a href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>お問い合わせ</a>
+    <a href="index.html#staff" class="mobile-staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>職員ログイン(デモ)</a>
   </nav>
 </header>
 
@@ -55,7 +71,7 @@
       <p class="breadcrumb"><a href="index.html">ホーム</a> / サービス</p>
       <span class="eyebrow">Services</span>
       <h1>サービス一覧</h1>
-      <p>LAGOMは、住まい・看護・介護・相談・リハビリ・保育・経営支援を、ひとつの会社でつなげて提供しています。住宅型有料老人ホームについては<a href="facilities.html" style="color:var(--hero-fg);">施設紹介ページ</a>をご覧ください。</p>
+      <p>LAGOMは、住まい・看護・介護・相談・リハビリ・保育・飲食・経営支援を、ひとつの会社でつなげて提供しています。住宅型有料老人ホームについては<a href="facilities.html" style="color:var(--hero-fg);">施設紹介ページ</a>をご覧ください。</p>
     </div>
   </div>
 
@@ -68,13 +84,41 @@
       <div class="prose" style="max-width:68ch;margin-bottom:2rem;">
         <p>主治医の指示に基づき、疾病や障がいなどで居宅療養されている方に看護を提供するサービスです。健康状態のアセスメント、日常生活の支援、ご家族への相談・助言、医療的なケア、予防的看護、認知症の看護、お看取りなどを行います。訪問看護ステーションよつばは24時間365日の対応体制を整えており、医療依存度の高い方も受け入れています。男性看護師も多く在籍し、体力を要するケアにも対応しています。</p>
       </div>
-      <div class="tablewrap" style="max-width:640px;">
-        <table class="meta-table">
-          <tr><th>拠点</th><td>訪問看護ステーション よつば／ゆいちご／みつば（計3拠点）</td></tr>
-          <tr><th>よつば拠点</th><td>千葉県松戸市小金原4-9-23 2F</td></tr>
-          <tr><th>電話 / FAX</th><td>047-369-7520 / 047-369-7521</td></tr>
-          <tr><th>対応</th><td>24時間365日</td></tr>
-        </table>
+      <div class="office-list">
+      <article class="office" id="kango-yotsuba">
+        <h3>訪問看護ステーションよつば</h3>
+        <p class="office-lead">24時間365日の対応で、医療依存度の高い方も受け入れています。リハビリにも対応します。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-0021 千葉県松戸市小金原4-9-23 2F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E5%B0%8F%E9%87%91%E5%8E%9F4-9-23%202F" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0473697520">047-369-7520</a> / 047-369-7521</td></tr>
+            <tr><th>対応</th><td>24時間365日</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A5%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E3%82%88%E3%81%A4%E3%81%B0_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">訪問看護 重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%AC%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E5%8C%BB%E7%99%82-DX-%E6%83%85%E5%A0%B1%E6%B4%BB%E7%94%A8%E5%8A%A0%E7%AE%97%E3%81%AB%E4%BC%B4%E3%81%86%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88%E6%8E%B2%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%82%88%E3%81%A4%E3%81%B0.pdf" target="_blank" rel="noopener">訪問看護医療DX情報活用加算に関する掲示（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より</p><p>自宅で過ごしたい、治療を続けたい、最期の時間を家族と過ごしたいという方を支えます。男性看護師も多数在籍し、力仕事にも対応します。</p><p>保険の範囲で難しいことがあっても、できる限り「できない」で終わらせず、柔軟に方法を探します。</p><p>訪問介護、福祉用具、ケアマネジャー、在宅クリニック、薬局など、多職種との連携を大切にしています。</p></div>
+      </article>
+      <article class="office" id="kango-yuichigo">
+        <h3>訪問看護ゆいちご</h3>
+        <p class="office-lead">「住み慣れた家で暮らしたい」という希望に、暮らしに合わせたサービスでお応えします。</p>
+        <ul class="chip-list"><li>健康状態の観察</li><li>病状悪化の防止・回復</li><li>療養生活の相談とアドバイス</li><li>リハビリテーション</li><li>点滴・注射などの医療処置</li><li>痛みの軽減・服薬管理</li><li>緊急時の対応</li><li>主治医・ケアマネジャー・薬剤師・歯科医師との連携 等</li></ul>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒341-0037 埼玉県三郷市高州3-458-2 ロイヤルシャトレー1F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E4%B8%89%E9%83%B7%E5%B8%82%E9%AB%98%E5%B7%9E3-458-2%20%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%88%E3%83%AC%E3%83%BC1F" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0489349011">048-934-9011</a> / 048-934-9044</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A3%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E3%82%86%E3%81%84%E3%81%A1%E3%81%94_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">訪問看護 重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%AB%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E5%8C%BB%E7%99%82-DX-%E6%83%85%E5%A0%B1%E6%B4%BB%E7%94%A8%E5%8A%A0%E7%AE%97%E3%81%AB%E4%BC%B4%E3%81%86%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88%E6%8E%B2%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%82%86%E3%81%84%E3%81%A1%E3%81%94.pdf" target="_blank" rel="noopener">訪問看護医療DX情報活用加算に関する掲示（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より</p><p>ご本人とご家族のお話を伺い、不安なく過ごすために自分たちに何ができるかを考えながらサービスを提供します。</p><p>病院では難しかった、お一人おひとりに時間をかける看護を。ご本人の「自由な生活」に医療職としてどう関われるかを、話し合いながら進めます。</p><p>ヘルパーやケアマネジャーなど、さまざまな人の協力で暮らしが変わり、困っている方が救われることが、この仕事のすごさだと考えています。</p></div>
+      </article>
+      <article class="office" id="kango-mitsuba">
+        <h3>訪問看護みつば</h3>
+        <p class="office-lead">その人らしい暮らしが続けられるよう、多角的な看護を提供します。</p>
+        <ul class="chip-list"><li>健康状態の観察</li><li>病状悪化の防止・回復</li><li>療養生活の相談とアドバイス</li><li>リハビリテーション</li><li>点滴・注射などの医療処置</li><li>痛みの軽減・服薬管理</li><li>緊急時の対応</li><li>主治医・ケアマネジャー・薬剤師・歯科医師との連携 等</li></ul>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒289-2714 千葉県旭市三川6134-3 グランボヌールA<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%97%AD%E5%B8%82%E4%B8%89%E5%B7%9D6134-3%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%9C%E3%83%8C%E3%83%BC%E3%83%ABA" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0489344398">048-934-4398</a> / 0479-75-4399</td></tr>
+            <tr><th>担当</th><td>菅谷 麻衣子</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A0%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E3%81%BF%E3%81%A4%E3%81%B0_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">訪問看護 重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A1%E3%80%87%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E5%8C%BB%E7%99%82-DX-%E6%83%85%E5%A0%B1%E6%B4%BB%E7%94%A8%E5%8A%A0%E7%AE%97%E3%81%AB%E4%BC%B4%E3%81%86%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88%E6%8E%B2%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%81%BF%E3%81%A4%E3%81%B0.pdf" target="_blank" rel="noopener">訪問看護医療DX情報活用加算に関する掲示（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より（菅谷）</p><p>地域で暮らす中での思いや希望を伺い、生き生きとした生活が続くよう、経験豊富な看護師が一緒に考えます。</p><p>在宅医療に不安をお持ちの方が、今後の治療や生活を具体的にイメージし、ニーズに合ったものを選べるよう寄り添います。ご本人とご家族にとっての「しあわせ」を常に考えます。</p></div>
+      </article>
       </div>
     </div>
   </section>
@@ -88,12 +132,39 @@
       <div class="prose" style="max-width:68ch;margin-bottom:2rem;">
         <p>自力での生活が困難な方に対して、訪問介護員(ホームヘルパー)がご自宅を直接訪問し、入浴・排泄・食事等の身体介護、掃除・洗濯などの生活援助、通院時の外出移動サポートなど、日常生活上の支援・介助を行います。</p>
       </div>
-      <div class="tablewrap" style="max-width:640px;">
-        <table class="meta-table">
-          <tr><th>拠点</th><td>訪問介護ステーション よつば／ゆいちご／みつば（計3拠点）</td></tr>
-          <tr><th>よつば拠点</th><td>千葉県松戸市小金原4-9-23 2F</td></tr>
-          <tr><th>電話 / FAX</th><td>047-369-7520 / 047-369-7521</td></tr>
-        </table>
+      <div class="office-list">
+      <article class="office" id="kaigo-yotsuba">
+        <h3>訪問介護ステーションよつば</h3>
+        <p class="office-lead">お一人おひとりのご要望・ご状況に合わせ、柔軟にサービスを提供しています。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-0021 千葉県松戸市小金原4-9-23 2F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E5%B0%8F%E9%87%91%E5%8E%9F4-9-23%202F" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0473697520">047-369-7520</a> / 047-369-7521</td></tr>
+            <tr><th>管理者</th><td>山下</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A7%E8%A8%AA%E5%95%8F%E4%BB%8B%E8%AD%B7%E3%82%88%E3%81%A4%E3%81%B0_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">訪問介護 重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A8%E3%83%98%E3%83%AB%E3%83%91%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%88%E3%81%A4%E3%81%B0_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8_%E9%9A%9C%E3%81%8C%E3%81%84.pdf" target="_blank" rel="noopener">重要事項説明書（居宅介護）（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">管理者より（山下）</p><p>介護士として5年以上の経験を積み、サービス提供責任者を務めています。将来の目標はケアマネジャーです。</p><p>ご自宅で困りごとのある方や「家にいたいけれど少し助けてほしい」という方のほか、住宅型の施設にも訪問します。頑張りすぎて体調を崩さないようサポートします。</p><p>挨拶、ありがとう、ごめんなさい。基本のコミュニケーションを大切に、安心して任せていただける関係を築きます。</p></div>
+      </article>
+      <article class="office" id="kaigo-yuichigo">
+        <h3>訪問介護ゆいちご</h3>
+        <p class="office-lead">生活の質の向上・維持のため、ご利用者様の介護でお応えします。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒341-0037 埼玉県三郷市高州3-458-2 ロイヤルシャトレー1F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E4%B8%89%E9%83%B7%E5%B8%82%E9%AB%98%E5%B7%9E3-458-2%20%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%88%E3%83%AC%E3%83%BC1F" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0489349011">048-934-9011</a> / 048-934-9044</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A0%E8%A8%AA%E5%95%8F%E4%BB%8B%E8%AD%B7%E3%82%86%E3%81%84%E3%81%A1%E3%81%94_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">訪問介護 重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A1%E8%A8%AA%E5%95%8F%E4%BB%8B%E8%AD%B7%E3%82%86%E3%81%84%E3%81%A1%E3%81%94_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8_%E9%9A%9C%E3%81%8C%E3%81%84-.pdf" target="_blank" rel="noopener">重要事項説明書（居宅介護）（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より</p><p>「ちょっと助けてもらえたら生活が続けられる」という声に、些細なことでもお応えします。</p><p>介護を頑張りすぎて疲れてしまうご家族にも目を向け、お話を伺ってサービスに反映します。</p></div>
+      </article>
+      <article class="office" id="kaigo-mitsuba">
+        <h3>訪問介護みつば</h3>
+        <p class="office-lead">ご自宅で心地のよい生活ができるよう、きめ細やかなサービスを行います。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒289-2714 千葉県旭市三川6134-3 グランボヌールA<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%97%AD%E5%B8%82%E4%B8%89%E5%B7%9D6134-3%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%9C%E3%83%8C%E3%83%BC%E3%83%ABA" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0489344398">048-934-4398</a> / 0479-75-4399</td></tr>
+            <tr><th>担当</th><td>菅谷 麻衣子</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A2%E8%A8%AA%E5%95%8F%E4%BB%8B%E8%AD%B7%E3%81%BF%E3%81%A4%E3%81%B0_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">訪問介護 重要事項説明書（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より（菅谷）</p><p>食事・排泄などの身体介護、調理・掃除・洗濯などの生活援助のほか、さまざまな悩みやご相談も承ります。</p><p>毎日の挨拶から始め、「来てもらえて嬉しい、安心する」と感じていただける関係を目指します。</p></div>
+      </article>
       </div>
     </div>
   </section>
@@ -114,13 +185,32 @@
         <div class="duty"><span class="num">04</span><div class="txt"><b>福祉用具のご相談</b><span>福祉用具の選び方についてアドバイスします</span></div></div>
         <div class="duty"><span class="num">05</span><div class="txt"><b>事業者間の調整</b><span>複数のサービス事業者間の連携・調整を行います</span></div></div>
       </div>
-      <div class="tablewrap" style="max-width:640px;">
-        <table class="meta-table">
-          <tr><th>拠点</th><td>ケアプランよつば／ケアプランゆいちご（計2拠点）</td></tr>
-          <tr><th>ケアプランよつば</th><td>千葉県松戸市小金原4-9-23 2F</td></tr>
-          <tr><th>電話 / FAX</th><td>047-702-3841 / 047-702-3842</td></tr>
-          <tr><th>管理者</th><td>高井 志保</td></tr>
-        </table>
+      <p class="body-text" style="max-width:68ch;">要介護・要支援の認定を受けた（受けようとする）在宅の方のために、専任の介護支援専門員（ケアマネージャー）がプランを作成します。福祉用具・介護用品のレンタル・購入や、住宅改修に関する助言も行います。訪問看護・訪問介護・住宅型有料老人ホームと多職種が関わって運営しているため、併設事業所とも連携しながらご提案します。</p>
+      <h3 class="sub">サービス提供までの流れ</h3>
+      <ol class="step-list"><li>介護サービス計画作成の依頼</li><li>アセスメント（状態・ニーズ・問題）</li><li>居宅サービス計画案（ケアプラン）作成</li><li>サービス担当者会議の開催（居宅サービス計画確定）</li><li>サービスの調整</li><li>サービスの提供</li><li>継続的管理、モニタリング</li></ol>
+      <div class="office-list">
+      <article class="office" id="plan-yotsuba">
+        <h3>ケアプランよつば</h3>
+        <p class="office-lead">毎日をもっと生き生きと、実りのあるものへとするために。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-0021 千葉県松戸市小金原4-9-23 2F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E5%B0%8F%E9%87%91%E5%8E%9F4-9-23%202F" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0477023841">047-702-3841</a> / 047-702-3842</td></tr>
+            <tr><th>管理者</th><td>高井 志保（常務執行役員）</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E5%B1%85%E5%AE%85%E4%BB%8B%E8%AD%B7%E6%94%AF%E6%8F%B4%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">居宅介護支援 重要事項説明書（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">管理者より（高井）</p><p>ご本人とご家族の望む生活スタイルを第一に、地域のサービスとの組み合わせを考えます。今いちばん困っていること、すぐ解決できることから着手します。</p><p>一度にすべて解決できなくても、まず1割でも2割でも。その後、時間をかけて10割に近づけます。</p><p>話しやすい空気づくりとチームワークで、スピード感のある対応を心がけています。</p></div>
+      </article>
+      <article class="office" id="plan-yuichigo">
+        <h3>ケアプランゆいちご</h3>
+        <p class="office-lead">人と人との繋がりを大切に、充実した日々に。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒341-0037 埼玉県三郷市高州3-458-2 ロイヤルシャトレー1F<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E4%B8%89%E9%83%B7%E5%B8%82%E9%AB%98%E5%B7%9E3-458-2%20%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%88%E3%83%AC%E3%83%BC1F" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0489349981">048-934-9981</a> / 048-934-9044</td></tr>
+            <tr><th>管理者</th><td>鈴木</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A2%E3%82%B1%E3%82%A2%E3%83%97%E3%83%A9%E3%83%B3%E3%82%86%E3%81%84%E3%81%A1%E3%81%94_%E5%B1%85%E5%AE%85%E4%BB%8B%E8%AD%B7%E6%94%AF%E6%8F%B4%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">居宅介護支援 重要事項説明書（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">管理者より（鈴木）</p><p>何が優先で、何にお困りなのか。ニーズを探り、今の生活を大きく変えずに続けられるプランを作成します。</p><p>ご自宅ではご本人・ご家族の思いが最優先です。思いを傾聴し、さまざまなご提案を行います。</p></div>
+      </article>
       </div>
     </div>
   </section>
@@ -136,25 +226,24 @@
         <p>シニアフィットネスの要素を取り入れたリハビリ特化型のデイサービスです。個別・集団でのリハビリ、脳を活性化するプログラム、ゆったりとした入浴、カラオケや囲碁・将棋・工作などのレクリエーションを通じて、心身の機能維持と生活の質の向上を目指します。経管栄養の方にもご対応しています。</p>
       </div>
 
-      <h3 class="sub" style="margin-top:0;">1日の過ごし方</h3>
-      <div class="day-schedule" style="max-width:520px;margin-bottom:1.8rem;">
-        <div class="day-item"><div class="day-time">ご来所</div><div class="day-text">健康チェック</div></div>
-        <div class="day-item"><div class="day-time"></div><div class="day-text">入浴</div></div>
-        <div class="day-item"><div class="day-time"></div><div class="day-text">機能訓練・個別リハビリ</div></div>
-        <div class="day-item"><div class="day-time">昼食</div><div class="day-text">口腔ケア</div></div>
-        <div class="day-item"><div class="day-time"></div><div class="day-text">休憩</div></div>
-        <div class="day-item"><div class="day-time"></div><div class="day-text">レクリエーション</div></div>
-        <div class="day-item"><div class="day-time"></div><div class="day-text">おやつ・趣味活動</div></div>
-        <div class="day-item"><div class="day-time"></div><div class="day-text">ご帰宅</div></div>
-      </div>
+      <h3 class="sub" style="margin-top:0;">特徴</h3>
+      <ul class="chip-list"><li>娯楽が充実（麻雀・パチンコ・スロット等）</li><li>スープリュームビジョントレーニング</li><li>ウォーターベッドでリラクゼーション</li><li>運動マシン（ニューステップ等）</li><li>趣味の充実（囲碁・将棋・手芸等）</li><li>カラオケ</li><li>外出イベント（状況により実施）</li><li>専門職による個別リハ・集団リハ</li><li>医療ニーズも相談可能（経管栄養など）</li><li>ゆったりできるお風呂</li><li>レク＋リハ＝アクティビティレク</li><li>脳トレ シナプソロジー</li></ul>
+      <h3 class="sub">ご利用の流れ（1日の過ごし方）</h3>
+      <ol class="step-list"><li>お迎え</li><li>健康状態の確認</li><li>入浴</li><li>個別機能訓練＋集団リハ</li><li>アクティビティ</li><li>口腔体操</li><li>昼食</li><li>口腔ケア・休息</li><li>レクリエーション、アクティビティ</li><li>おやつ</li><li>趣味の時間、集団体操</li><li>ご帰宅</li></ol>
 
-      <div class="tablewrap" style="max-width:640px;">
-        <table class="meta-table">
-          <tr><th>所在地</th><td>千葉県松戸市樋野口599-4</td></tr>
-          <tr><th>電話 / FAX</th><td>047-712-0857 / 047-712-0856</td></tr>
-          <tr><th>営業時間</th><td>9:30〜16:45（月〜土曜／日曜定休・祝日営業）</td></tr>
-          <tr><th>料金</th><td>お問い合わせください</td></tr>
-        </table>
+      <div class="office-list">
+      <article class="office" id="day-kiwami">
+        <h3>デイサービス極み</h3>
+        <p class="office-lead">一人ひとりの個性を極める。一日が充実したと思えるデイサービスです。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒271-0067 千葉県松戸市樋野口599-4<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E6%A8%8B%E9%87%8E%E5%8F%A3599-4" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0477120857">047-712-0857</a> / 047-712-0856</td></tr>
+            <tr><th>利用時間</th><td>月〜土曜 9:30〜16:45（日曜休み・祝日も営業）</td></tr>
+            <tr><th>料金</th><td>下記の料金表（2024年4月1日付）をご確認ください</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2024/09/%E2%91%A9%E6%A5%B5%E3%81%BF_%E9%80%9A%E6%89%80%E4%BB%8B%E8%AD%B7_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">通所介護 重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2024/09/%E2%91%AA2024_4_1_%E6%A5%B5%E3%81%BF_%E6%96%99%E9%87%91%E8%A1%A8pdf.pdf" target="_blank" rel="noopener">料金表（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より</p><p>ご自宅で長い時間を過ごされている方に、一日を通して張りのある生活を送っていただける運営を行います。</p><p>身体機能が低下しやすいご高齢の方に無理のないリハビリを実施し、ご自宅での生活に生かせるよう支援します。</p></div>
+      </article>
       </div>
     </div>
   </section>
@@ -163,17 +252,62 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">児童発達支援</span>
-        <h2>児童発達支援よつば</h2>
+        <h2>お子様の成長を、専門職のチームで支えます。</h2>
       </div>
-      <div class="prose" style="max-width:68ch;">
-        <p>お子様の発達を支援する療育サービスです。詳しいご案内は準備中です。ご利用をご検討の方は、お気軽にお問い合わせください。</p>
-        <!-- 児童発達支援よつば：現行サイトのページ内容を取得後、支援内容・対象年齢等を追記 -->
+      <div class="prose" style="max-width:68ch;margin-bottom:1.6rem;">
+        <p>児童発達管理責任者、看護師、理学療法士、作業療法士、保育士、介護福祉士が在籍し、集団活動と個別の活動を通じてお子様の成長を支援します。お風呂を併設しており、入浴して帰宅できます（体調や状況により入浴できない場合があります）。</p>
       </div>
-      <p style="margin-top:1rem;"><a class="btn btn-outline" href="contact.html">お問い合わせする</a></p>
+      <h3 class="sub">対象となるお子様</h3>
+      <ul class="plain-list"><li>0歳〜6歳の未就学児</li><li>看護師が常駐し、発達障害・医療的ケア児・重症心身障害児の受け入れが可能です。人工呼吸器等をご利用の場合もご相談ください。</li><li>受給者証が必要です。お持ちでない方は、お住まいの市役所への申請が必要です。</li><li>受給者証を申請中の方も、見学等を受け付けています。</li></ul>
+      <h3 class="sub">ご利用の流れ</h3>
+      <ol class="step-list"><li>保護者の方よりお子様をお預かり</li><li>健康状態の確認</li><li>はじめの会（挨拶・出席確認・スケジュールの確認）</li><li>集団支援、個別支援</li><li>昼食（お弁当持参）</li><li>集団支援、個別支援、お風呂</li><li>おやつ</li><li>帰りの会</li><li>保護者の方のお迎え</li></ol>
+      <div class="office-list">
+      <article class="office" id="jidou-yotsuba">
+        <h3>児童発達支援事業所 よつば</h3>
+        <p class="office-lead">集団での生活と個別での支援で、一人ひとりを尊重して支えます。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-2251 千葉県松戸市金ケ作245-5<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E9%87%91%E3%82%B1%E4%BD%9C245-5" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0477017385">047-701-7385</a> / 047-701-7386</td></tr>
+            <tr><th>メール</th><td><a href="mailto:jihatsu428@gmail.com">jihatsu428@gmail.com</a></td></tr>
+            <tr><th>受付時間</th><td>月〜金曜 9:00〜18:00</td></tr>
+            <tr><th>お預かり</th><td>平日 10:00〜16:00（祝日も開所。時間や送迎はご相談ください）</td></tr>
+            <tr><th>担当</th><td>池上 直輝</td></tr>
+            <tr><th>Instagram</th><td><a href="https://www.instagram.com/jihatsu_428/" target="_blank" rel="noopener">@jihatsu_428</a>（活動の様子を掲載）</td></tr>
+          </table></div>
+        <ul class="doc-links"><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E2%91%A6%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E3%82%88%E3%81%A4%E3%81%B0_%E9%87%8D%E8%A6%81%E4%BA%8B%E9%A0%85%E8%AA%AC%E6%98%8E%E6%9B%B8.pdf" target="_blank" rel="noopener">重要事項説明書（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/20250401_%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%87%AA%E5%B7%B1%E8%A9%95%E4%BE%A1%E7%B7%8F%E6%8B%AC%E8%A1%A8_%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%88%E3%81%A4%E3%81%B0.pdf" target="_blank" rel="noopener">事業所における自己評価総括表（PDF・公式サイト）</a></li><li><a href="https://lagom-kango.com/wp/wp-content/uploads/2026/07/%E8%87%AA%E5%B7%B1%E8%A9%95%E4%BE%A1%E7%B5%90%E6%9E%9C%E7%AD%89%E3%81%AE%E5%85%AC%E8%A1%A8%E3%81%AB%E4%BF%82%E3%82%8B%E5%B1%8A%E3%81%91%E5%87%BA%E6%9B%B8_%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%88%E3%81%A4%E3%81%B0.pdf" target="_blank" rel="noopener">自己評価結果等の公表に係る届出書（PDF・公式サイト）</a></li></ul>
+        <div class="voice"><p class="voice-by">担当者より（池上）</p><p>得意なことや苦手なことが自分でも分かりにくい時期だからこそ、お子様・ご家族と一緒に知り、支える力添えをします。</p><p>目標に向けた支援では、ご家族との情報共有をとても重視しています。</p><p>集団での生活や、スイング（大きなブランコ）などの大型遊具、ジェットバスでの入浴など、自宅とは違った経験ができます。</p></div>
+      </article>
+      </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="consulting">
+  <section class="section section-alt" id="restaurant">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">飲食</span>
+        <h2>食と人、人と人を繋ぐお店。</h2>
+        <p>手作りプリンや、和だしのクリームソースで仕上げたハンバーグ、人気ナンバー1のチキンオーバーライスなどをご用意しています。</p>
+      </div>
+      <div class="care-grid"><div><h4>メニュー（全品サラダ・スープ付き）</h4><ul><li>チキンオーバーライス</li><li>ハンバーグ</li><li>オムライス</li><li>牛すじカレー</li></ul></div><div><h4>デザートメニュー</h4><ul><li>プリン</li><li>メープルシフォンケーキ</li><li>チーズテリーヌ ブルーベリーソース バニラアイストッピング など</li></ul></div></div>
+      <div class="office-list">
+      <article class="office" id="lipont">
+        <h3>LIPONT（リポン）</h3>
+        <p class="office-lead">レトロな内装に合わせた、どこか懐かしさを感じるメニューをご用意しています。</p>
+        <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒271-0064 千葉県松戸市上本郷4178<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E4%B8%8A%E6%9C%AC%E9%83%B74178" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話</th><td><a href="tel:0473758899">047-375-8899</a></td></tr>
+            <tr><th>営業時間</th><td>月・火・木・金・土・日 11:30〜14:30（ラストオーダー 14:00）</td></tr>
+            <tr><th>定休日</th><td>水曜日</td></tr>
+            <tr><th>管理者</th><td>村井</td></tr>
+          </table></div>
+        
+        <div class="voice"><p class="voice-by">管理者より（村井）</p><p>店名は、Le pont（架け橋）と Line（絆、繋がり）から。コロナ禍を経て改めて感じた「人と人との繋がり」を、料理と場所でつくりたいという思いで開店しました。</p><p>また来たいと思っていただけるお店づくりを、スタッフ一同心がけています。</p></div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="consulting">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">コンサル事業</span>
@@ -185,14 +319,28 @@
       <div class="card-grid cols-2" style="max-width:720px;">
         <div class="card">
           <h3>開業・開設支援</h3>
-          <p>市場分析、融資計画、収支計画、各種申請書類の作成アドバイス、人材・利用者募集の支援を行います。</p>
+          <p>市場分析、融資計画、収支計画、申請書類・運営規約・雇用契約などの作成アドバイス、人材募集、利用者募集を支援します。</p>
         </div>
         <div class="card">
           <h3>経営改善</h3>
           <p>業務効率化、経費削減、稼働率向上など、既存施設の経営改善をご提案します。</p>
         </div>
       </div>
+      <div style="max-width:720px;margin-top:1.4rem;"><div class="voice"><p class="voice-by">担当者より</p><p>何よりスピードを第一に、初期対応の早さを大事にしています。施設・訪問看護・訪問介護の運営で培った経験から、老人ホームの運営、事業拡大、顧客の広げ方、人材の活かし方、各事業所の強みの活かし方などをサポートします。</p><p>松戸・柏を中心に、地域の方々の行き先が困らないよう、在宅と施設の繋がりを活かして支援します。早い退院につながる点で、病院にも貢献できると考えています。</p></div></div>
+      <p class="fine" style="margin-top:1rem;">窓口：株式会社LAGOM 作佐部 純己</p>
       <p style="margin-top:1.4rem;"><a class="btn btn-outline" href="contact.html">コンサルについて相談する</a></p>
+    </div>
+  </section>
+
+  <section class="hero final-cta" style="padding-block:clamp(48px,7vw,80px);">
+    <div class="container" style="text-align:center;">
+      <h2 style="color:var(--hero-fg);font-size:clamp(1.4rem,3vw,1.9rem);">まずはお気軽にご相談ください。<br> We are happy to help you.</h2>
+      <p class="lead" style="margin-inline:auto;">ご本人・ご家族・ケアマネージャーの方からのご相談を承っています。</p>
+      <a class="big-tel" href="tel:0473697520">047-369-7520</a>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-accent" href="tel:0473697520">電話で相談する</a>
+        <a class="btn btn-ghost" href="contact.html">お問い合わせフォーム</a>
+      </div>
     </div>
   </section>
 
@@ -230,6 +378,9 @@
           <a href="news.html">お知らせ</a>
           <a href="access.html">アクセス</a>
           <a href="contact.html">お問い合わせ</a>
+          <a href="privacy.html">個人情報保護方針</a>
+          <a href="https://twitter.com/LAGOM27950246" target="_blank" rel="noopener">X（旧Twitter）</a>
+          <a href="https://www.instagram.com/lagom27950246/" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
     </div>

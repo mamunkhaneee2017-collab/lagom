@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
 <title>LAGOMについて｜株式会社LAGOM</title>
 <meta name="description" content="株式会社LAGOMの理念、代表メッセージ、スタッフ紹介、会社概要をご案内します。「ちょうどよい」をキーワードに、看護・介護の現場を支えています。">
 <link rel="icon" type="image/svg+xml" href="images/icons/favicon.svg">
@@ -14,9 +15,13 @@
 <link rel="stylesheet" href="css/global.css">
 <link rel="stylesheet" href="css/components.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/staff-demo.css">
+<link rel="stylesheet" href="css/theme.css">
 </head>
-<body class="has-sticky-cta">
+<body class="has-sticky-cta theme">
 <a class="skip-link" href="#main">本文へスキップ</a>
+
+<p class="unofficial"><b>非公式・リニューアル提案</b>　このサイトは制作者による提案用サンプルです。株式会社LAGOMの公式サイトは <a href="https://lagom-kango.com/" target="_blank" rel="noopener">lagom-kango.com</a> です。</p>
 
 <header class="site-header">
   <div class="container header-inner">
@@ -24,27 +29,38 @@
       <span class="brand-logo-chip"><img src="images/icons/Lagom Logo.png" alt="株式会社LAGOM" class="brand-logo"></span>
       <span class="wordmark-caption">株式会社LAGOM</span>
     </a>
-    <nav class="main-nav" aria-label="メインメニュー">
-      <a href="about.html">LAGOMについて</a>
-      <a href="services.html">サービス</a>
-      <a href="facilities.html">施設紹介</a>
-      <a href="consider.html">ご利用を検討の方</a>
-      <a href="recruitment.html">採用情報</a>
+    <a class="header-tel" href="tel:0473697520"><small>お電話でのご相談</small><b>047-369-7520</b></a>
+    <div class="header-actions">
+      <a class="btn btn-staff" href="index.html#staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>職員ログイン</a>
+      <a class="btn header-cta" href="contact.html">お問い合わせ</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-bar">
+    <nav class="main-nav container" aria-label="メインメニュー">
+      <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>ホーム</a>
+      <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-8.8C.8 8.4 2.6 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.4 0 5.2 3.4 3.5 7.2C19 16.6 12 21 12 21z"/></svg>LAGOMについて</a>
+      <a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg>サービス</a>
+      <a href="facilities.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>施設紹介</a>
+      <a href="consider.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7"/><path d="M12 17v.01"/></svg>ご利用を検討の方</a>
+      <a href="recruitment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>採用情報</a>
+      <a href="news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8"/></svg>お知らせ</a>
+      <a href="access.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
     </nav>
-    <a class="btn btn-outline header-cta" href="contact.html">お問い合わせ</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
-      <span></span><span></span><span></span>
-    </button>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="モバイルメニュー">
-    <a href="about.html">LAGOMについて</a>
-    <a href="services.html">サービス</a>
-    <a href="facilities.html">施設紹介</a>
-    <a href="consider.html">ご利用を検討の方</a>
-    <a href="recruitment.html">採用情報</a>
-    <a href="news.html">お知らせ</a>
-    <a href="access.html">アクセス</a>
-    <a href="contact.html">お問い合わせ</a>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>ホーム</a>
+    <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-8.8C.8 8.4 2.6 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.4 0 5.2 3.4 3.5 7.2C19 16.6 12 21 12 21z"/></svg>LAGOMについて</a>
+    <a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg>サービス</a>
+    <a href="facilities.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>施設紹介</a>
+    <a href="consider.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7"/><path d="M12 17v.01"/></svg>ご利用を検討の方</a>
+    <a href="recruitment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>採用情報</a>
+    <a href="news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8"/></svg>お知らせ</a>
+    <a href="access.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
+    <a href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>お問い合わせ</a>
+    <a href="index.html#staff" class="mobile-staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>職員ログイン(デモ)</a>
   </nav>
 </header>
 
@@ -72,6 +88,12 @@
     </div>
   </section>
 
+  <section class="section" id="mission" style="padding-top:0;">
+    <div class="container"><div class="section-head"><span class="eyebrow">ミッション</span><h2>LAGOMの2つのミッション</h2></div>
+      <div class="card-grid cols-2"><div class="card"><h3>看護師・介護士の処遇改善</h3><p>現場で働く人が自信を持ち、ゆたかな心で患者さんに接するために。</p></div><div class="card"><h3>持続可能な福祉・街づくり</h3><p>お子様からご高齢の方まで、地域に参加できる仕組みづくりへ。</p></div></div>
+    </div>
+  </section>
+
   <section class="section section-alt" id="message">
     <div class="container">
       <div class="section-head">
@@ -82,7 +104,8 @@
         <p>特に賃金面では、他の職種に比べて低いという実態があります。現場で働く人たちが、自信を持って仕事をして、ゆたかな心で患者さん第一に接して欲しいからこそ、処遇の改善は大事だと感じています。</p>
       </div>
       <div class="prose" style="max-width:68ch;margin-top:1.4rem;">
-        <p>代表の後藤卓也は、病院での看護師勤務を経て施設長を務めた経験を持ちます。その現場経験から、「看護は大変な仕事」という一般的なイメージを、「すごい仕事」に変えていきたいという想いでLAGOMを立ち上げました。</p>
+        <p>代表の後藤卓也は、大手病院で看護師を務め、その後、松戸市内のサービス付き高齢者向け住宅で施設長を経験しました。その中で、看護師・介護士の立場を改善したいという想いを抱き、LAGOMを立ち上げました。看護師時代、友人に「大変な仕事だよね」と同情されることもあり、そのイメージを「すごい仕事」に変えたいと考えています。</p>
+        <p>患者ファーストで考えたとき、最期の場所の選択肢はまだ多くありません。LAGOMは病院以外の「選択の場所」として存在し、それを増やしていくことを目指しています。</p>
         <p>もうひとつのテーマは、福祉を起点にした持続可能なまちづくりです。訪問看護はご高齢の方だけでなく、お子様のいるご家庭にも伺います。お子様たちが社会に出ていけるような地域づくりや、元気なご高齢の方が地域活動に参加できるような仕組みを、LAGOMは長期的に育てていきたいと考えています。</p>
         <div class="signature">
           <span class="role">代表取締役</span>
@@ -107,7 +130,12 @@
           <p style="font-size:.76rem;color:var(--ink-soft);margin-top:.4rem;">※イラスト・氏名・紹介文はイメージです(実在のスタッフではありません)。</p>
         </div>
       </div>
-      <p style="margin-top:1.2rem;font-size:.9rem;color:var(--ink-soft);">各拠点にも、それぞれの現場を支える管理者・スタッフがいます。スタッフの声は今後も順次ご紹介していく予定です。</p>
+      <article class="office" style="max-width:680px;margin-top:1.4rem;">
+        <h3>執行役員 石塚</h3>
+        <p class="office-lead">松戸市に根付いた医療福祉を展開</p>
+        <div class="voice"><p class="voice-by">スタッフの声（要約）</p><p>介護士として3年、看護師として病院に約5年勤務し、現在は訪問看護・訪問介護・各施設を中心に取り組んでいます。</p><p>新しい施設もあるため、現場が回っているか、人材教育、接遇、マナーなど、基本的な部分のチェックを意識しています。</p><p>医療依存度の高い方が安全に暮らせ、お元気な方は地域に出て活動できるよう支援したい。松戸市内全域、そして市外へと、少しずつサービスの範囲を広げていきたいと考えています。</p><p>ご家族にお伝えするのは、まず「無理をしないでほしい」ということ。看護師・介護職のほか、ケアマネジャー、往診の先生、薬剤師などとも連携し、選択肢を広げます。</p><p>行き場を失った方や身寄りのない方の生活を、訪問看護・訪問介護・訪問入浴などで支え、ご満足いただいた事例もあります。</p></div>
+      </article>
+      <p style="margin-top:1.2rem;font-size:.9rem;color:var(--ink-soft);">各拠点にも、それぞれの現場を支える管理者・スタッフがいます。担当者の声は<a href="services.html">サービス</a>・<a href="facilities.html">施設紹介</a>に掲載しています。</p>
       <!-- 追加のスタッフインタビューは提供され次第、随時追加してください -->
     </div>
   </section>
@@ -122,13 +150,25 @@
         <table class="meta-table">
           <tr><th>会社名</th><td>株式会社LAGOM</td></tr>
           <tr><th>代表</th><td>後藤卓也</td></tr>
-          <tr><th>設立</th><td>平成30年11月22日（2018年11月）</td></tr>
+          <tr><th>開所</th><td>平成30年11月22日（2018年11月）</td></tr>
           <tr><th>資本金</th><td>1,000万円</td></tr>
-          <tr><th>事業内容</th><td>住宅型有料老人ホーム／訪問看護／訪問介護／居宅介護支援／デイサービス／児童発達支援／コンサル事業</td></tr>
+          <tr><th>事業内容</th><td>住宅型有料老人ホーム／訪問看護／訪問介護／居宅介護支援／デイサービス／児童発達支援／飲食（LIPONT）／コンサル事業<br>拠点の一覧は<a href="access.html">アクセス</a>をご覧ください</td></tr>
           <tr><th>所在地</th><td>〒270-0027 千葉県松戸市二ツ木1903番地 鶴ハイム507</td></tr>
           <tr><th>電話 / FAX</th><td>047-369-7520 / 047-369-7521</td></tr>
           <tr><th>メール</th><td><a href="mailto:lagom1130@gmail.com">lagom1130@gmail.com</a></td></tr>
         </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero final-cta" style="padding-block:clamp(48px,7vw,80px);">
+    <div class="container" style="text-align:center;">
+      <h2 style="color:var(--hero-fg);font-size:clamp(1.4rem,3vw,1.9rem);">まずはお気軽にご相談ください。<br> We are happy to help you.</h2>
+      <p class="lead" style="margin-inline:auto;">ご本人・ご家族・ケアマネージャーの方からのご相談を承っています。</p>
+      <a class="big-tel" href="tel:0473697520">047-369-7520</a>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-accent" href="tel:0473697520">電話で相談する</a>
+        <a class="btn btn-ghost" href="contact.html">お問い合わせフォーム</a>
       </div>
     </div>
   </section>
@@ -167,6 +207,9 @@
           <a href="news.html">お知らせ</a>
           <a href="access.html">アクセス</a>
           <a href="contact.html">お問い合わせ</a>
+          <a href="privacy.html">個人情報保護方針</a>
+          <a href="https://twitter.com/LAGOM27950246" target="_blank" rel="noopener">X（旧Twitter）</a>
+          <a href="https://www.instagram.com/lagom27950246/" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
     </div>

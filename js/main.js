@@ -6,6 +6,7 @@
 
   // Mark the current page's nav link for assistive tech / styling
   var here = location.pathname.split('/').pop() || 'index.html';
+  if (here.indexOf('news-') === 0) here = 'news.html';
   document.querySelectorAll('.main-nav a, .mobile-nav a').forEach(function (link) {
     var target = link.getAttribute('href').split('/').pop();
     if (target === here) link.setAttribute('aria-current', 'page');

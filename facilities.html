@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
 <title>施設紹介｜株式会社LAGOM</title>
 <meta name="description" content="株式会社LAGOMが運営する住宅型有料老人ホーム6施設をご紹介します。所在地・料金・提供する医療的ケアなどをご案内します。">
 <link rel="icon" type="image/svg+xml" href="images/icons/favicon.svg">
@@ -14,9 +15,13 @@
 <link rel="stylesheet" href="css/global.css">
 <link rel="stylesheet" href="css/components.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/staff-demo.css">
+<link rel="stylesheet" href="css/theme.css">
 </head>
-<body class="has-sticky-cta">
+<body class="has-sticky-cta theme">
 <a class="skip-link" href="#main">本文へスキップ</a>
+
+<p class="unofficial"><b>非公式・リニューアル提案</b>　このサイトは制作者による提案用サンプルです。株式会社LAGOMの公式サイトは <a href="https://lagom-kango.com/" target="_blank" rel="noopener">lagom-kango.com</a> です。</p>
 
 <header class="site-header">
   <div class="container header-inner">
@@ -24,27 +29,38 @@
       <span class="brand-logo-chip"><img src="images/icons/Lagom Logo.png" alt="株式会社LAGOM" class="brand-logo"></span>
       <span class="wordmark-caption">株式会社LAGOM</span>
     </a>
-    <nav class="main-nav" aria-label="メインメニュー">
-      <a href="about.html">LAGOMについて</a>
-      <a href="services.html">サービス</a>
-      <a href="facilities.html">施設紹介</a>
-      <a href="consider.html">ご利用を検討の方</a>
-      <a href="recruitment.html">採用情報</a>
+    <a class="header-tel" href="tel:0473697520"><small>お電話でのご相談</small><b>047-369-7520</b></a>
+    <div class="header-actions">
+      <a class="btn btn-staff" href="index.html#staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>職員ログイン</a>
+      <a class="btn header-cta" href="contact.html">お問い合わせ</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-bar">
+    <nav class="main-nav container" aria-label="メインメニュー">
+      <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>ホーム</a>
+      <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-8.8C.8 8.4 2.6 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.4 0 5.2 3.4 3.5 7.2C19 16.6 12 21 12 21z"/></svg>LAGOMについて</a>
+      <a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg>サービス</a>
+      <a href="facilities.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>施設紹介</a>
+      <a href="consider.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7"/><path d="M12 17v.01"/></svg>ご利用を検討の方</a>
+      <a href="recruitment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>採用情報</a>
+      <a href="news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8"/></svg>お知らせ</a>
+      <a href="access.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
     </nav>
-    <a class="btn btn-outline header-cta" href="contact.html">お問い合わせ</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
-      <span></span><span></span><span></span>
-    </button>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="モバイルメニュー">
-    <a href="about.html">LAGOMについて</a>
-    <a href="services.html">サービス</a>
-    <a href="facilities.html">施設紹介</a>
-    <a href="consider.html">ご利用を検討の方</a>
-    <a href="recruitment.html">採用情報</a>
-    <a href="news.html">お知らせ</a>
-    <a href="access.html">アクセス</a>
-    <a href="contact.html">お問い合わせ</a>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>ホーム</a>
+    <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-8.8C.8 8.4 2.6 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.4 0 5.2 3.4 3.5 7.2C19 16.6 12 21 12 21z"/></svg>LAGOMについて</a>
+    <a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg>サービス</a>
+    <a href="facilities.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>施設紹介</a>
+    <a href="consider.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7"/><path d="M12 17v.01"/></svg>ご利用を検討の方</a>
+    <a href="recruitment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>採用情報</a>
+    <a href="news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8"/></svg>お知らせ</a>
+    <a href="access.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>アクセス</a>
+    <a href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>お問い合わせ</a>
+    <a href="index.html#staff" class="mobile-staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>職員ログイン(デモ)</a>
   </nav>
 </header>
 
@@ -55,112 +71,162 @@
       <p class="breadcrumb"><a href="index.html">ホーム</a> / 施設紹介</p>
       <span class="eyebrow">Facilities</span>
       <h1>施設紹介</h1>
-      <p>LAGOMは千葉県内で6棟の住宅型有料老人ホームを運営しています。各施設のご案内は、確認できている情報の範囲で掲載しています。</p>
+      <p>LAGOMは千葉県内で6棟の住宅型有料老人ホームを運営しています。所在地・料金・対応できるケアを施設ごとにご案内します。</p>
     </div>
   </div>
 
-  <section class="section" id="shimon-yagasaki">
+  <section class="section section-alt" aria-label="施設一覧">
     <div class="container">
-      <div class="card-grid" style="grid-template-columns:1fr;gap:2rem;max-width:820px;">
-        <div style="display:grid;gap:1.6rem;grid-template-columns:1fr;" class="fac-block">
-          <img src="images/シモン八ケ崎%20外観写真.jpg" alt="シモン八ケ崎の外観写真" class="facility-photo ratio-16-9">
-          <div>
-            <span class="card tag" style="display:inline-block;">住宅型有料老人ホーム</span>
-            <h2 style="margin-top:.6rem;">シモン八ケ崎</h2>
-            <p class="body-text" style="margin-top:.6rem;">バイタル管理、口腔・爪・耳のケア、服薬管理、点滴、採血、吸引、褥瘡処置、導尿など、医療的なケアにも対応する住宅型有料老人ホームです。</p>
-            <div class="tablewrap" style="margin-top:1.2rem;">
-              <table class="meta-table">
-                <tr><th>所在地</th><td>〒270-0023 千葉県松戸市八ケ崎4-9-8</td></tr>
-                <tr><th>電話 / FAX</th><td>047-700-5994 / 047-700-5995</td></tr>
-                <tr><th>家賃</th><td>45,000円</td></tr>
-                <tr><th>敷金</th><td>180,000円</td></tr>
-                <tr><th>水光熱費</th><td>10,000円</td></tr>
-                <tr><th>管理費</th><td>10,000円</td></tr>
-              </table>
-            </div>
-            <p style="font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;">※上記に加え、ご利用になる介護保険サービスの費用が別途かかります。</p>
-            <p style="margin-top:1rem;"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a></p>
-          </div>
-        </div>
-      </div>
+      <p class="body-text">看護師が常駐する施設、普段の暮らしに近い環境の施設、面会の自由を大切にする施設など、ご利用者様とご家族の目線でサービスを提供しています。</p>
+      <ul class="jump-list"><li><a href="#shimon-yagasaki">シモン八ケ崎</a></li><li><a href="#iroha-tokiwadaira">いろは常盤平</a></li><li><a href="#diamante-koganehara">ディアマンテ小金原</a></li><li><a href="#jardin-nagareyama">ジャルダン流山</a></li><li><a href="#jardin-kashiwa-tanaka">ジャルダン柏たなか</a></li><li><a href="#sol-oriens-asahi">ソールオリエンス旭</a></li></ul>
+      <p class="fine">施設入居のお問い合わせ：担当 太田 聖矢 <a href="tel:08073138460">080-7313-8460</a></p>
     </div>
+  </section>
+
+  <section class="section" id="shimon-yagasaki">
+    <div class="container"><div class="facility">
+      <img src="images/シモン八ケ崎%20外観写真.jpg" alt="シモン八ケ崎の外観写真" class="facility-photo ratio-16-9" loading="lazy">
+      <span class="chip">住宅型有料老人ホーム</span>
+      <h2>シモン八ケ崎</h2>
+      <p class="body-text">バイタルや言語だけではないコミュニケーション力で、お一人おひとりと真摯に向き合います。</p>
+      <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-0023 千葉県松戸市八ケ崎4-9-8<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E5%85%AB%E3%82%B1%E5%B4%8E4-9-8" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0477005994">047-700-5994</a> / 047-700-5995</td></tr>
+            <tr><th>家賃</th><td>45,000円</td></tr>
+            <tr><th>敷金</th><td>180,000円</td></tr>
+            <tr><th>光熱水費</th><td>10,000円</td></tr>
+            <tr><th>管理費</th><td>10,000円</td></tr>
+          </table></div>
+      <p class="fine">※別途、介護保険サービス等の費用がかかる場合があります。詳しくはお問い合わせください。</p>
+      <h3 class="sub">受け入れ可能な方（対応できるケア）</h3>
+      <div class="care-grid"><div><h4>健康</h4><ul><li>バイタルチェック</li><li>口腔ケア</li><li>爪のケア</li><li>耳垢の除去</li></ul></div><div><h4>医療</h4><ul><li>投薬</li><li>点滴</li><li>採血</li><li>たんの吸引</li><li>床ずれ処置</li><li>尿道カテーテルの挿入</li></ul></div><div><h4>療養</h4><ul><li>軟膏の塗布・湿布</li><li>軽微なケガに対する処置</li><li>人工肛門などのストマ器具にたまった排泄物の廃棄</li><li>自己導尿を補助するカテーテルの準備</li></ul></div></div>
+      <div class="voice"><p class="voice-by">担当者より</p><p>重度の方が多く、言葉でのやりとりが難しい方もいらっしゃいます。ちょっとした仕草や表情、バイタルサインから、入居者様の思いを見逃さない「看護の五感」を大事にしています。</p><p>在宅で診ていただいていた先生（クリニック）との関係や情報を引き継ぎ、ご本人・ご家族に合わせた生活を重視します。</p><p>終末期の方を多く受け入れており、面会制限は設けていません。ご家族との時間を大切に過ごしていただけます。</p></div>
+      <p class="btn-row"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a> <a class="btn btn-outline" href="https://www.youtube.com/watch?v=DO35-enqlks" target="_blank" rel="noopener">施設紹介動画（YouTube）</a></p>
+    </div></div>
   </section>
 
   <section class="section section-alt" id="iroha-tokiwadaira">
-    <div class="container">
-      <div class="card-grid" style="grid-template-columns:1fr;gap:2rem;max-width:820px;">
-        <div>
-          <img src="images/いろは常盤平%20外観写真.jpg" alt="いろは常盤平の外観写真" class="facility-photo ratio-16-9">
-          <span class="card tag" style="display:inline-block;margin-top:1.2rem;">住宅型有料老人ホーム</span>
-          <h2 style="margin-top:.6rem;">いろは常盤平</h2>
-          <p class="body-text" style="margin-top:.6rem;">24時間看護師が在中し、医療的なケアが必要な方にも対応する住宅型有料老人ホームです。</p>
-          <div class="tablewrap" style="margin-top:1.2rem;">
-            <table class="meta-table">
-              <tr><th>所在地</th><td>〒270-2261 千葉県松戸市常盤平3-17-2</td></tr>
-              <tr><th>電話 / FAX</th><td>047-702-3672 / 047-702-3673</td></tr>
-              <tr><th>家賃</th><td>45,000円</td></tr>
-              <tr><th>敷金</th><td>180,000〜220,000円</td></tr>
-              <tr><th>水光熱費</th><td>10,000円</td></tr>
-              <tr><th>管理費</th><td>10,000円</td></tr>
-              <tr><th>施設長</th><td>阿知波 浩平</td></tr>
-            </table>
-          </div>
-          <p style="font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;">※上記に加え、ご利用になる介護保険サービスの費用が別途かかります。</p>
-          <p style="margin-top:1rem;"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a></p>
-        </div>
-      </div>
-    </div>
+    <div class="container"><div class="facility">
+      <img src="images/いろは常盤平%20外観写真.jpg" alt="いろは常盤平の外観写真" class="facility-photo ratio-16-9" loading="lazy">
+      <span class="chip">住宅型有料老人ホーム</span>
+      <h2>いろは常盤平</h2>
+      <p class="body-text">コミュニケーションを大切に、アットホームな明るい施設。24時間看護師が在中しています。</p>
+      <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-2261 千葉県松戸市常盤平3-17-2<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E5%B8%B8%E7%9B%A4%E5%B9%B33-17-2" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0477023672">047-702-3672</a> / 047-702-3673</td></tr>
+            <tr><th>家賃</th><td>45,000円</td></tr>
+            <tr><th>敷金</th><td>180,000〜220,000円</td></tr>
+            <tr><th>光熱水費</th><td>10,000円</td></tr>
+            <tr><th>管理費</th><td>10,000円</td></tr>
+            <tr><th>管理者</th><td>阿知波 浩平</td></tr>
+          </table></div>
+      <p class="fine">※別途、介護保険サービス等の費用がかかる場合があります。詳しくはお問い合わせください。</p>
+      <h3 class="sub">受け入れ可能な方（対応できるケア）</h3>
+      <div class="care-grid"><div><h4>健康</h4><ul><li>バイタルチェック</li><li>口腔ケア</li><li>爪のケア</li><li>耳垢の除去</li><li>食事の介助</li></ul></div><div><h4>医療</h4><ul><li>投薬</li><li>点滴</li><li>採血</li><li>たんの吸引</li><li>床ずれ処置</li><li>尿道カテーテルの挿入</li><li>経管栄養剤</li></ul></div><div><h4>療養</h4><ul><li>軟膏の塗布・湿布</li><li>軽微なケガに対する処置</li><li>人工肛門などのストマ器具にたまった排泄物の廃棄</li><li>自己導尿を補助するカテーテルの準備</li></ul></div><div><h4>環境</h4><ul><li>週2回のお部屋の掃除</li><li>洗濯</li><li>買い物代行</li><li>入浴介助（清拭）</li></ul></div></div>
+      <div class="voice"><p class="voice-by">管理者より（阿知波）</p><p>「施設では自宅のような生活ができないのでは」という不安に対し、入居者様・ご家族様のご希望に沿えるようお力添えします。</p><p>急な体調変化にも、経験豊富な看護師が対応します。病院の良さ（医療面）と在宅の良さ（自由な生活）の中間に位置する施設です。</p></div>
+      <p class="btn-row"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a> <a class="btn btn-outline" href="https://www.youtube.com/watch?v=SOjHUJQ3eLw" target="_blank" rel="noopener">施設紹介動画（YouTube）</a></p>
+    </div></div>
   </section>
 
   <section class="section" id="diamante-koganehara">
-    <div class="container">
-      <div class="card-grid" style="grid-template-columns:1fr;gap:2rem;max-width:820px;">
-        <div>
-          <img src="images/ディアマンテ小金原%20外観写真.jpg" alt="ディアマンテ小金原の外観写真" class="facility-photo ratio-16-9">
-          <span class="card tag" style="display:inline-block;margin-top:1.2rem;">住宅型有料老人ホーム</span>
-          <h2 style="margin-top:.6rem;">ディアマンテ小金原</h2>
-          <p class="body-text" style="margin-top:.6rem;">訪問看護・訪問介護の拠点にも近い、小金原エリアの住宅型有料老人ホームです。</p>
-          <div class="tablewrap" style="margin-top:1.2rem;">
-            <table class="meta-table">
-              <tr><th>所在地</th><td>千葉県松戸市小金原8丁目8-10</td></tr>
-              <tr><th>料金</th><td>お問い合わせください</td></tr>
-            </table>
-          </div>
-          <!-- 住所は会社パンフレットより。電話番号・料金は現行サイト個別ページを取得の上、追記してください -->
-          <p style="margin-top:1rem;"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a></p>
-        </div>
-      </div>
-    </div>
+    <div class="container"><div class="facility">
+      <img src="images/ディアマンテ小金原%20外観写真.jpg" alt="ディアマンテ小金原の外観写真" class="facility-photo ratio-16-9" loading="lazy">
+      <span class="chip">住宅型有料老人ホーム</span>
+      <h2>ディアマンテ小金原</h2>
+      <p class="body-text">普段の暮らしに近い空間を提供。お家に帰ってきたような安心感。</p>
+      <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-0021 千葉県松戸市小金原8-8-10<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9D%BE%E6%88%B8%E5%B8%82%E5%B0%8F%E9%87%91%E5%8E%9F8-8-10" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0477103607">047-710-3607</a> / 047-710-3608</td></tr>
+            <tr><th>家賃</th><td>43,000〜45,000円</td></tr>
+            <tr><th>敷金</th><td>172,000〜180,000円</td></tr>
+            <tr><th>光熱水費</th><td>10,000円</td></tr>
+            <tr><th>管理費</th><td>5,000円</td></tr>
+          </table></div>
+      <p class="fine">※別途、介護保険サービス等の費用がかかる場合があります。詳しくはお問い合わせください。</p>
+      <h3 class="sub">受け入れ可能な方（対応できるケア）</h3>
+      <div class="care-grid"><div><h4>健康</h4><ul><li>バイタルチェック</li><li>口腔ケア</li><li>爪のケア</li><li>耳垢の除去</li></ul></div><div><h4>医療</h4><ul><li>投薬</li><li>点滴</li><li>採血</li><li>たんの吸引</li><li>床ずれ処置</li><li>尿道カテーテルの挿入</li></ul></div><div><h4>療養</h4><ul><li>軟膏の塗布・湿布</li><li>軽微なケガに対する処置</li><li>人工肛門などのストマ器具にたまった排泄物の廃棄</li><li>自己導尿を補助するカテーテルの準備</li></ul></div></div>
+      <div class="voice"><p class="voice-by">担当者より</p><p>職員と入居者様の距離が近く、声が届きやすいアットホームな施設です。お誕生日の少し豪華な夕飯やケーキ、紙芝居、夏のかき氷などを楽しんでいます。</p><p>食事には特に気を使い、食べる量が少なくなっても身になるものをと、手作りの料理も提供しています。</p><p>入浴介助など1対1の時間を大切に、皆の前では言いづらいことも伺えるよう努めています。</p></div>
+      <p class="btn-row"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a> <a class="btn btn-outline" href="https://www.youtube.com/watch?v=eeg9s1Cibk0" target="_blank" rel="noopener">施設紹介動画（YouTube）</a></p>
+    </div></div>
   </section>
 
-  <section class="section section-alt">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">その他の住宅型有料老人ホーム</span>
-        <h2>ジャルダン流山／ジャルダン柏たなか／ソールオリエンス旭</h2>
-        <p>準備中の施設ページです。所在地・料金など詳しいご案内は、お電話またはお問い合わせフォームにて承ります。</p>
+  <section class="section section-alt" id="jardin-nagareyama">
+    <div class="container"><div class="facility">
+      <div class="photo-placeholder ratio-16-9">施設写真は準備中です</div>
+      <span class="chip">住宅型有料老人ホーム</span>
+      <h2>ジャルダン流山</h2>
+      <p class="body-text">ご自宅のような環境で、リラックスして過ごせるようお手伝いします。</p>
+      <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒270-0176 千葉県流山市加1-1226-13<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%B5%81%E5%B1%B1%E5%B8%82%E5%8A%A01-1226-13" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0471585567">04-7158-5567</a> / 04-7158-5568</td></tr>
+            <tr><th>家賃</th><td>45,000円</td></tr>
+            <tr><th>敷金</th><td>180,000円</td></tr>
+            <tr><th>管理費</th><td>10,000円</td></tr>
+            <tr><th>共益費</th><td>15,000円</td></tr>
+            <tr><th>規模</th><td>21床</td></tr>
+            <tr><th>管理者</th><td>宇佐美</td></tr>
+          </table></div>
+      <p class="fine">※別途、介護保険サービス等の費用がかかる場合があります。詳しくはお問い合わせください。</p>
+      <h3 class="sub">受け入れ可能な方（対応できるケア）</h3>
+      <div class="care-grid"><div><h4>健康</h4><ul><li>バイタルチェック</li><li>口腔ケア</li><li>爪のケア</li><li>耳垢の除去</li></ul></div><div><h4>医療</h4><ul><li>投薬</li><li>点滴</li><li>採血</li><li>たんの吸引</li><li>床ずれ処置</li><li>尿道カテーテルの挿入</li></ul></div><div><h4>療養</h4><ul><li>軽微なケガに対する処置</li><li>人工肛門などのストマ器具にたまった排泄物の廃棄</li><li>自己導尿を補助するカテーテルの準備</li></ul></div></div>
+      <div class="voice"><p class="voice-by">管理者より（宇佐美）</p><p>見晴らしの良い高台の閑静な立地で、日当たりも良好です。21床の小規模な施設のため、細やかなサービスを受けられます。</p><p>ベテランの介護士が多く在籍し、ご希望があれば提携するデイサービスも利用できます。</p><p>利用者様主体を掲げ、ご本人・ご家族と密にコミュニケーションをとりながら、ご要望に沿った生活を支えます。</p></div>
+      <p class="btn-row"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a> <a class="btn btn-outline" href="https://www.youtube.com/watch?v=TGFcnBNP6oU" target="_blank" rel="noopener">施設紹介動画（YouTube）</a></p>
+    </div></div>
+  </section>
+
+  <section class="section" id="jardin-kashiwa-tanaka">
+    <div class="container"><div class="facility">
+      <div class="photo-placeholder ratio-16-9">施設写真は準備中です</div>
+      <span class="chip">住宅型有料老人ホーム</span>
+      <h2>ジャルダン柏たなか</h2>
+      <p class="body-text">笑顔溢れる、誰もが自分らしくいられる居場所を提供します。</p>
+      <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒277-0803 千葉県柏市小青田1-6-4<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%9F%8F%E5%B8%82%E5%B0%8F%E9%9D%92%E7%94%B01-6-4" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0471701002">04-7170-1002</a> / 04-7170-1003</td></tr>
+            <tr><th>家賃</th><td>45,000円</td></tr>
+            <tr><th>敷金</th><td>180,000円</td></tr>
+            <tr><th>管理費</th><td>10,000円</td></tr>
+            <tr><th>共益費</th><td>10,000円</td></tr>
+          </table></div>
+      <p class="fine">※別途、介護保険サービス等の費用がかかる場合があります。詳しくはお問い合わせください。</p>
+      <h3 class="sub">受け入れ可能な方（対応できるケア）</h3>
+      <div class="care-grid"><div><h4>健康</h4><ul><li>バイタルチェック</li><li>口腔ケア</li><li>爪のケア</li><li>耳垢の除去</li></ul></div><div><h4>医療</h4><ul><li>投薬</li><li>点滴</li><li>採血</li><li>たんの吸引</li><li>床ずれ処置</li><li>尿道カテーテルの挿入</li></ul></div><div><h4>療養</h4><ul><li>軟膏の塗布・湿布</li><li>軽微なケガに対する処置</li><li>人工肛門などのストマ器具にたまった排泄物の廃棄</li><li>自己導尿を補助するカテーテルの準備</li></ul></div></div>
+      <div class="voice"><p class="voice-by">担当者より</p><p>日当たりがよく、広々とした居室をご用意しています。ご入居者様の笑顔であふれる施設を目指しています。</p><p>24時間介護職が在中し、生活のご相談・お困りごとにいつでもお応えします。ご見学も随時受け付けています。</p></div>
+      <p class="btn-row"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a> <a class="btn btn-outline" href="https://www.youtube.com/watch?v=VwAqrwlLER0" target="_blank" rel="noopener">施設紹介動画（YouTube）</a></p>
+    </div></div>
+  </section>
+
+  <section class="section section-alt" id="sol-oriens-asahi">
+    <div class="container"><div class="facility">
+      <div class="photo-placeholder ratio-16-9">施設写真は準備中です</div>
+      <span class="chip">住宅型有料老人ホーム</span>
+      <h2>ソールオリエンス旭</h2>
+      <p class="body-text">急な体調変化などに対応できる、経験豊富な看護師が在籍しています。</p>
+      <div class="tablewrap"><table class="meta-table">
+            <tr><th>所在地</th><td>〒289-2714 千葉県旭市三川6172-4<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%97%AD%E5%B8%82%E4%B8%89%E5%B7%9D6172-4" target="_blank" rel="noopener">地図を見る</a></td></tr>
+            <tr><th>電話 / FAX</th><td><a href="tel:0479855818">0479-85-5818</a> / 0479-85-5819</td></tr>
+            <tr><th>家賃</th><td>45,000円</td></tr>
+            <tr><th>敷金（家賃4か月分）</th><td>180,000円</td></tr>
+            <tr><th>管理費</th><td>10,000円</td></tr>
+            <tr><th>共益費</th><td>15,000円</td></tr>
+            <tr><th>管理者</th><td>高木 薫</td></tr>
+          </table></div>
+      <p class="fine">※別途、介護保険サービス等の費用がかかる場合があります。詳しくはお問い合わせください。</p>
+      
+      <div class="voice"><p class="voice-by">管理者より（高木）</p><p>24時間看護師が在中し、急な体調変化にも対応します。施設内に厨房があり、おいしい食事を提供。ご希望があれば併設のデイサービスで運動もできます。</p><p>「ここに来て良かった、住みやすい」と思っていただけるよう、さまざまな声に耳を傾けます。</p><p>理学療法士が常駐し、今ある身体機能の低下を予防するためのリハビリを続けられます。</p></div>
+      <p class="btn-row"><a class="btn btn-outline" href="contact.html">見学・入居のご相談</a> <a class="btn btn-outline" href="https://www.youtube.com/watch?v=f7SZCkR0KTs" target="_blank" rel="noopener">施設紹介動画（YouTube）</a></p>
+    </div></div>
+  </section>
+
+  <section class="hero final-cta" style="padding-block:clamp(48px,7vw,80px);">
+    <div class="container" style="text-align:center;">
+      <h2 style="color:var(--hero-fg);font-size:clamp(1.4rem,3vw,1.9rem);">まずはお気軽にご相談ください。<br> We are happy to help you.</h2>
+      <p class="lead" style="margin-inline:auto;">ご本人・ご家族・ケアマネージャーの方からのご相談を承っています。</p>
+      <a class="big-tel" href="tel:0473697520">047-369-7520</a>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-accent" href="tel:0473697520">電話で相談する</a>
+        <a class="btn btn-ghost" href="contact.html">お問い合わせフォーム</a>
       </div>
-      <div class="card-grid cols-3">
-        <div class="card">
-          <span class="tag">住宅型有料老人ホーム</span>
-          <h3>ジャルダン流山</h3>
-          <p>詳細ページ準備中です。</p>
-          <a class="card-cta" href="contact.html">お問い合わせ →</a>
-        </div>
-        <div class="card">
-          <span class="tag">住宅型有料老人ホーム</span>
-          <h3>ジャルダン柏たなか</h3>
-          <p>詳細ページ準備中です。</p>
-          <a class="card-cta" href="contact.html">お問い合わせ →</a>
-        </div>
-        <div class="card">
-          <span class="tag">住宅型有料老人ホーム</span>
-          <h3>ソールオリエンス旭</h3>
-          <p>詳細ページ準備中です。</p>
-          <a class="card-cta" href="contact.html">お問い合わせ →</a>
-        </div>
-      </div>
-      <!-- 上記3施設：現行サイトの個別ページを取得し、住所・電話・料金・特徴を追記してください -->
     </div>
   </section>
 
@@ -198,6 +264,9 @@
           <a href="news.html">お知らせ</a>
           <a href="access.html">アクセス</a>
           <a href="contact.html">お問い合わせ</a>
+          <a href="privacy.html">個人情報保護方針</a>
+          <a href="https://twitter.com/LAGOM27950246" target="_blank" rel="noopener">X（旧Twitter）</a>
+          <a href="https://www.instagram.com/lagom27950246/" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
     </div>
